@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- Pengaturan karakter dan tampilan responsif untuk berbagai ukuran layar -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Judul halaman yang tampil di tab browser -->
+    <title>Personal Portfolio</title>
+    
+    <!-- Menghubungkan file CSS eksternal -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigasi utama (Navbar) -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <!-- Daftar menu navigasi dengan tautan anchor ke masing-masing bagian -->
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#pesan">Pesan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Kerangka bagian halaman (isi lengkap akan ditambahkan pada tahap selanjutnya) -->
+    <main>
+        <!-- Bagian Home: perkenalan singkat, foto profil, dan tombol navigasi -->
+        <section id="home" class="home-section">
+            <div class="home-container">
+                <!-- Kolom teks perkenalan -->
+                <div class="home-text">
+                    <h1>Irwan Saputra</h1>
+                    <p class="home-role">Mahasiswa Bisnis Digital</p>
+                    <p class="home-summary">
+                        Berfokus pada Digital Marketing serta layanan Digital Adsvertising
+                    </p>
+                    <!-- Tombol menuju bagian About dan Contact -->
+                    <div class="home-actions">
+                        <a href="#about" class="btn btn-primary">Tentang Saya</a>
+                        <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+                    </div>
+                </div>
+
+                <!-- Kolom foto profil (placeholder) -->
+                <div class="home-image">
+                    <div class="profile-placeholder" role="img" aria-label="Placeholder Foto Profil">
+                        <img src="assets/images/pp.jpeg" alt="Foto Profil">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian About: biografi, pendidikan, pengalaman, minat, dan tujuan -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <h2>About Me</h2>
+
+                <!-- Biografi singkat -->
+                <p class="about-bio">
+                    Saya adalah Mahasiswa Program Studi D4 Bisnis Digital di Politeknik Negeri Banjarmasin. Saya memiliki ketertarikan dalam bidang Digital Marketing dan Digital Adsvertising. Saya senang membantu bisnis berkembang melalui kemampuan saya dalam bidang Digital.
+                </p>
+
+                <!-- Riwayat Pendidikan -->
+                <div class="about-block">
+                    <h3>Riwayat Pendidikan</h3>
+                    <ul>
+                        <li>D4 Bisnis Digital — Politeknik Negeri Banjarmasin (2025 – Sekarang)</li>
+                        <li>SMK Muhammadiyah 3 Banjarmasin — Jurusan TKJ (2022 – 2024)</li>
+                    </ul>
+                </div>
+
+                <!-- Pengalaman -->
+                <div class="about-block">
+                    <h3>Pengalaman</h3>
+                    <ul>
+                        <li>Magang Tekomsel — Media Kreatif (2025)</li>
+                        <li>Magang Radio Republik Indonesia — Bagian Rekaman (2023)</li>
+                    </ul>
+                </div>
+
+                <!-- Minat -->
+                <div class="about-block">
+                    <h3>Minat</h3>
+                    <ul>
+                        <li>Digital Marketing</li>
+                        <li>Digital Adsvertising</li>
+                        <li>Media Sosial</li>
+                    </ul>
+                </div>
+
+                <!-- Tujuan atau Cita-cita -->
+                <div class="about-block">
+                    <h3>Tujuan</h3>
+                    <p>
+                        Menjadi Digital Marketing yang membantu bisnis yang stagnan berkembang dari segi omzet dan pendapatan. 
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Skills: daftar kemampuan dalam bentuk kartu/grid -->
+        <section id="skills" class="skills-section">
+            <div class="skills-container">
+                <h2>Skills</h2>
+                <div class="skills-grid">
+                    <!-- Kartu Skill 1 -->
+                    <article class="skill-card">
+                        <h3>Coppywriting</h3>
+                        <p class="skill-level">Menengah • 2 Tahun</p>
+                        <p class="skill-desc">Menulis caption, hook, dan naskah persuasif (seperti formula AIDA atau PAS), serta merancang rencana konten—termasuk video pendek (Reels, TikTok, Shorts) dan artikel.</p>
+                    </article>
+
+                    <!-- Kartu Skill 2 -->
+                    <article class="skill-card">   
+                        <h3>Data Analytics</h3>
+                        <p class="skill-level">Menengah • 2 Tahun</p>
+                        <p class="skill-desc"> Membaca performa kampanye, traffic, dan perilaku pengguna menggunakan alat seperti Google Analytics, Google Search Console, atau insight bawaan platform.</p>
+                    </article>
+
+                    <!-- Kartu Skill 3 -->
+                    <article class="skill-card">
+                        <h3>SEO</h3>
+                        <p class="skill-level">Dasar • 1 Tahun</p>
+                        <p class="skill-desc"> Riset kata kunci, optimasi on-page agar halaman muncul di hasil pencarian organik (SEO).</p>
+                    </article>
+
+                    <!-- Kartu Skill 4 -->
+                    <article class="skill-card">
+                        <h3>Paid Adsvertising</h3>
+                        <p class="skill-level">Dasar • 1 Tahun</p>
+                        <p class="skill-desc"> Mengatur target audiens, anggaran, dan pengujian iklan di platform seperti Meta Ads, Google Ads, atau TikTok Ads.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Contact: informasi kontak dengan placeholder yang perlu diganti pemilik -->
+        <section id="contact" class="contact-section">
+            <div class="contact-container">
+                <h2>Contact</h2>
+                <p class="contact-note">
+                </p>
+
+                <div class="contact-card">
+                    <ul class="contact-list">
+                        <li>
+                            <strong>Nama:</strong> Irwan Saputra
+                        </li>
+                        <li>
+                            <strong>Lokasi:</strong> Banjarmasin, Kalimantan Selatan — Indonesia
+                        </li>
+                        <li>
+                            <strong>Telepon:</strong>
+                            <a href="tel:+628XXXXXXXXXX">+62 831-1042-3644</a>
+                        </li>
+                        <li>
+                            <strong>WhatsApp:</strong>
+                            <a href="https://wa.me/6283110423644" target="_blank" rel="noopener noreferrer">Chat via WhatsApp</a>
+                        </li>
+                        <li>
+                            <strong>Email:</strong>
+                            <a href="mailto:irwansaputra3010@gmail.com">irwansaputra3010@gmail.com</a>
+                        </li>
+                    </ul>
+
+                    <!-- Tautan media sosial (ganti # dengan URL profil Anda) -->
+                    <div class="social-links">
+                        <span>Media Sosial:</span>
+                        <a href="https://instagram.com/irwn.sptraa" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://facebook.com/username_anda" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        <a href="https://linkedin.com/in/username_anda" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Pesan: formulir kirim pesan ke WhatsApp -->
+        <section id="pesan" class="pesan-section">
+            <div class="pesan-container">
+                <h2>Kirim Pesan</h2>
+                <p class="pesan-note">
+                    Isi formulir di bawah ini untuk mengirim pesan langsung melalui WhatsApp.
+                </p>
+
+                <form id="message-form" class="pesan-form" novalidate>
+                    <div class="form-group">
+                        <label for="sender-name">Nama Pengirim</label>
+                        <input type="text" id="sender-name" name="senderName" placeholder="Masukkan nama Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message-subject">Judul Pesan</label>
+                        <input type="text" id="message-subject" name="messageSubject" placeholder="Masukkan judul pesan" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message-body">Isi Pesan</label>
+                        <textarea id="message-body" name="messageBody" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Kirim</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Menghubungkan file JavaScript eksternal -->
+    <script src="js/script.js"></script>
+</body>
+</html>

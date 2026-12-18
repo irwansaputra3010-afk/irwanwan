@@ -1,0 +1,460 @@
+/* File styling utama untuk Personal Portfolio (Tema Dark Modern) */
+
+/* Reset dasar agar margin dan padding bawaan browser tidak mengganggu */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Scroll halus saat mengklik tautan anchor */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Latar belakang gelap dengan nuansa biru navy & teks terang */
+body {
+    background-color: #060d18;
+    background-image: radial-gradient(circle at 80% 10%, rgba(14, 165, 233, 0.12), transparent 45%),
+                      radial-gradient(circle at 15% 60%, rgba(56, 189, 248, 0.08), transparent 40%);
+    color: #e2e8f0;
+    font-family: sans-serif;
+}
+
+/* ================================
+   Navbar (Sticky & Transparan Gelap)
+   ================================ */
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: rgba(6, 13, 24, 0.88);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 1rem;
+    z-index: 1000;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    list-style: none;
+}
+
+.nav-menu a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    padding: 0.45rem 1rem;
+    border-radius: 999px; /* Bentuk pill seperti pada referensi */
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-menu a:hover {
+    background-color: #e2e8f0;
+    color: #060d18;
+}
+
+@media (max-width: 600px) {
+    .nav-menu {
+        gap: 0.6rem;
+    }
+
+    .nav-menu a {
+        font-size: 0.85rem;
+        padding: 0.35rem 0.75rem;
+    }
+}
+
+/* ================================
+   Bagian Home
+   ================================ */
+.home-section {
+    padding: 5rem 1.5rem;
+}
+
+.home-container {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.5rem;
+}
+
+.home-text {
+    flex: 1;
+}
+
+.home-text h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+.home-role {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #38bdf8;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 1.25rem;
+}
+
+.home-summary {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #94a3b8;
+    margin-bottom: 2rem;
+}
+
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: bold;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #38bdf8;
+    color: #060d18;
+}
+
+.btn-primary:hover {
+    background-color: #7dd3fc;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Foto profil placeholder dengan aksen merah marun seperti referensi */
+.home-image {
+    flex-shrink: 0;
+}
+
+.profile-placeholder {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: linear-gradient(135deg, #991b1b, #1e293b);
+    color: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border: 3px solid rgba(56, 189, 248, 0.4);
+    box-shadow: 0 0 30px rgba(14, 165, 233, 0.2);
+}
+
+.profile-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .home-container {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-actions {
+        justify-content: center;
+    }
+
+    .profile-placeholder {
+        width: 170px;
+        height: 170px;
+    }
+}
+
+/* ================================
+   Bagian About
+   ================================ */
+.about-section {
+    padding: 4.5rem 1.5rem;
+    background-color: rgba(15, 23, 42, 0.55);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.about-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-container h2 {
+    font-size: 1.9rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-bottom: 1.25rem;
+    border-bottom: 2px solid rgba(56, 189, 248, 0.35);
+    padding-bottom: 0.5rem;
+}
+
+.about-bio {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #cbd5e1;
+    margin-bottom: 2rem;
+}
+
+.about-block {
+    margin-bottom: 1.75rem;
+}
+
+.about-block h3 {
+    font-size: 1.15rem;
+    color: #38bdf8;
+    margin-bottom: 0.6rem;
+    letter-spacing: 0.5px;
+}
+
+.about-block ul {
+    padding-left: 1.25rem;
+    line-height: 1.7;
+    color: #94a3b8;
+}
+
+.about-block li {
+    margin-bottom: 0.35rem;
+}
+
+.about-block p {
+    line-height: 1.7;
+    color: #94a3b8;
+}
+
+/* ================================
+   Bagian Skills
+   ================================ */
+.skills-section {
+    padding: 4.5rem 1.5rem;
+}
+
+.skills-container {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.skills-container h2 {
+    font-size: 1.9rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-bottom: 1.75rem;
+    border-bottom: 2px solid rgba(56, 189, 248, 0.35);
+    padding-bottom: 0.5rem;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1.5rem;
+}
+
+.skill-card {
+    background-color: rgba(15, 23, 42, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    padding: 1.5rem;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(56, 189, 248, 0.5);
+    box-shadow: 0 8px 24px rgba(14, 165, 233, 0.15);
+}
+
+.skill-icon {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #38bdf8;
+    margin-bottom: 0.75rem;
+}
+
+.skill-card h3 {
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin-bottom: 0.35rem;
+}
+
+.skill-level {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #38bdf8;
+    margin-bottom: 0.75rem;
+}
+
+.skill-desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #94a3b8;
+}
+
+/* ================================
+   Bagian Contact
+   ================================ */
+.contact-section {
+    padding: 4.5rem 1.5rem;
+    background-color: rgba(15, 23, 42, 0.55);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.contact-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact-container h2 {
+    font-size: 1.9rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid rgba(56, 189, 248, 0.35);
+    padding-bottom: 0.5rem;
+}
+
+.contact-note {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin-bottom: 1.5rem;
+    font-style: italic;
+}
+
+.contact-card {
+    background-color: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    padding: 1.75rem;
+}
+
+.contact-list {
+    list-style: none;
+    line-height: 2;
+    margin-bottom: 1.25rem;
+    color: #cbd5e1;
+}
+
+.contact-list a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.contact-list a:hover {
+    text-decoration: underline;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.social-links span {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.social-links a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+/* ================================
+   Bagian Pesan
+   ================================ */
+.pesan-section {
+    padding: 4.5rem 1.5rem;
+}
+
+.pesan-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.pesan-container h2 {
+    font-size: 1.9rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-bottom: 0.75rem;
+    border-bottom: 2px solid rgba(56, 189, 248, 0.35);
+    padding-bottom: 0.5rem;
+}
+
+.pesan-note {
+    font-size: 0.95rem;
+    color: #94a3b8;
+    margin-bottom: 1.5rem;
+}
+
+.pesan-form {
+    background-color: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    padding: 1.75rem;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.45rem;
+    color: #e2e8f0;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    background-color: #060d18;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+    font-family: sans-serif;
+    font-size: 0.95rem;
+    color: #ffffff;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+.pesan-form button {
+    border: none;
+    cursor: pointer;
+}
